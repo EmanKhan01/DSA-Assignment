@@ -22,17 +22,23 @@ Compare searching performance using:
 
 ## Running in Dev-C++
 This program uses C++11 features (`auto` and `chrono`).
-Enable C++11 in Compiler Options, or add `-std=c++11` to the compiler command-line options. Then compile and run `list_vs_set.cpp`.
+
 
 ## Results
-Run the program on your own computer and enter the actual output below. Times vary by computer and by run.
 
-| Method | Values found | Time (milliseconds) |
-|---|---:|---:|
-| Linear search (vector) | Enter result | Enter result |
-| Search (`unordered_set`) | Enter result | Enter result |
+SEARCH RESULTS
 
-Take a screenshot of your program's actual output and upload it to GitHub.
+Linear Search
+Found: 1000
+Time: 327.163 milliseconds
+
+Set Search
+Found: 1000
+Time: 1.0022 milliseconds
+
+COMPARISON
+Linear Search: 327.163 ms
+Set Search: 1.0022 ms
 
 ## Conclusion
 Linear search checks vector elements one by one, so its time complexity is O(n) per search. An `unordered_set` uses hashing and has average O(1) search complexity. The measured times depend on the computer and generated data.
